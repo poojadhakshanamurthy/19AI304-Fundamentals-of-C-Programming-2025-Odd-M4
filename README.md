@@ -439,23 +439,8 @@ void convertFirstCLastC(char str[])
 
     str[len - 1] = toupper((unsigned char)str[len - 1]);
 }
-
-int main()
-{
-    char str[100];
-
-    printf("Enter a string: ");
-    scanf("%[^\n]", str);
-
-    convertFirstCLastC(str);
-
-    printf("Modified string: %s", str);
-
-    return 0;
-}
 ```
 # Output:
-<img width="1464" height="744" alt="image" src="https://github.com/user-attachments/assets/34bca199-166e-4796-9e78-abbc0e5cb980" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
